@@ -1,0 +1,57 @@
+{% extends 'pages/base.html' %}
+
+{% load static %}
+{% block content %}
+    <h3 class="text-3xl text-center text-gray-900 p-4">
+        {{message}}</h3>
+    <form method="post" class="grid grid-cols-2 max-w-5xl mx-auto">
+        {% csrf_token %}
+        <div class="field">
+            <label for="{{ user.first_name.id_for_label }}">First Name</label>
+            {{user.first_name}}
+        </div>
+        <div class="field">
+            <label for="{{ user.last_name.id_for_label }}">Last Name</label>
+            {{user.last_name}}
+        </div>
+         <div class="field">
+            <label for="{{ user.username.id_for_label }}">Username</label>
+            {{user.username}}
+        </div>
+        <div class="field">
+            <label for="{{ form.age.id_for_label }}">Age</label>
+            {{client.age}}
+        </div>
+        <div class="field">
+            <label for="{{ user.email.id_for_label }}">Email</label>
+            {{user.email}}
+        </div>
+        <div class="field">
+            <label for="{{ client.phone.id_for_label }}">Phone Number</label>
+            {{client.phone}}
+        </div>
+        <div class="field">
+            <label for="{{ client.address.id_for_label }}">Address</label>
+            {{client.address}}
+        </div>
+        <div class="field">
+            <label for="{{ client.state.id_for_label }}">State</label>
+            {{client.state}}
+        </div>
+        <div class="field">
+            <label for="{{ client.city.id_for_label }}">City</label>
+            {{client.city}}
+        </div>
+        <div class="field">
+            <label for="{{ user.password1.id_for_label }}">Password</label>
+            {{user.password1}}
+        </div>
+        <div class="field">
+            <label for="{{ user.password2.id_for_label }}">confirm password</label>
+            {{user.password2}}
+        </div>
+        <button
+        class="bg-gray-900 text-amber-300 flex items-center justify-center hover:bg-gray-800 w-36 h-12 rounded-2xl mt-6 ml-96 col-span-2"
+        >submit</button>
+    </form>
+{% endblock content %}

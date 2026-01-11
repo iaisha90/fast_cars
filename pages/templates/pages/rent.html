@@ -1,0 +1,36 @@
+{% extends 'pages/base.html' %}
+
+{% load static %}
+{% block content %}
+
+<h3 class="font-inter text-2xl">{{message}}</h3>
+<form method="post">
+    {% csrf_token %} 
+    <div class="w-[25%] mx-auto mt-8">
+        <div class="field">
+            <label>pick up date</label>                
+            {{booking.pick_up_date}}
+        </div>
+        <br> 
+        <div class="field">
+            <label for="">drop off date</label>   
+            {{booking.drop_off_date}}
+        <br>
+        </div>
+        <div class="field">
+            <label>Pick up Location</label>
+            {{booking.pick_up_location}}
+        <br>
+        </div>
+        <div class="field">
+            <label>drop off location</label>
+            {{booking.drop_off_location}}
+        </div>
+
+        <button 
+        class="bg-gray-900 text-amber-300 flex items-center justify-center hover:bg-gray-800 w-36 h-12 rounded-2xl mx-auto mt-4"
+        type="submit">submit</button>
+    </div>
+</form>
+
+{% endblock content %}

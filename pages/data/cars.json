@@ -1,0 +1,58 @@
+
+[{
+    "id": 1,
+    "name": "Toyota Corolla 2008",
+    "category": "Economy",
+    "description": "A reliable and fuel-efficient sedan, perfect for city driving and long trips. Comfortable, smooth, and easy to handle.",
+    "availability": true,
+    "image": "cars/toyota_corolla_2008.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Honda Civic 2007",
+    "category": "Economy",
+    "description": "A stylish and dependable compact car offering great performance, comfort, and excellent fuel economy.",
+    "availability": true,
+    "image": "cars/honda_civic_2007.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Kia Forte 2012",
+    "category": "Economy",
+    "description": "A modern sedan with a sleek design, advanced safety features, and a comfortable interior for everyday travel.",
+    "availability": true,
+    "image": "cars/kia_forte_2012.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Ford Escape 2010",
+    "category": "Economy",
+    "description": "A compact and budget-friendly car, ideal for city commutes and short trips with excellent fuel efficiency.",
+    "availability": true,
+    "image": "cars/ford_escape_2010.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Nissan Sentra 2004",
+    "category": "Economy",
+    "description": "A spacious and comfortable sedan with smooth handling and modern technology for stress-free driving.",
+    "availability": true,
+    "image": "cars/nissan_sentra_2004.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Toyota HighLander 2005",
+    "category": "Economy",
+    "description": "A small, agile, and fuel-efficient vehicle designed for easy navigation through busy city streets.",
+    "availability": true,
+    "image": "cars/toyota_highlander_2005.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Ford Mustang 2006",
+    "category": "Economy",
+    "description": "A sporty and refined compact car offering excellent handling, stylish design, and a premium driving experience.",
+    "availability": true,
+    "image": "cars/ford_mustang_2006.jpg"
+  }
+]

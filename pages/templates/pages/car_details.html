@@ -1,0 +1,31 @@
+{% extends 'pages/base.html' %}
+
+{% load static %}
+{% block content %}
+
+<div class="w-[40%] mx-auto mt-8 p-4">    
+               <div>
+                 <div>
+                    <img src="{% static 'pages/images/' %}{{ car.image }}" alt="" width="500"
+                    class="drop-shadow-sm shadow-black"
+                    >
+                 </div>
+                 <div class="mt-4 p-4 mx-auto">
+                    <h2 class="font-inter font-bold">{{car.name}}</h2>
+                    <h3 class="font-normal font-lato">category: {{car.category}}</h3>
+                    <p class="font-light font-montserrat">description: {{car.description}}</p>
+                    {% if car.availability == True %}
+                    <p class="text-green-700">Available</p>
+                    {% else %}
+                    <p class="text-red-600">Not available</p>
+                    {% endif %}
+                 </div>
+                 <div>
+                    <a 
+                    class="bg-gray-900 text-amber-300 flex items-center justify-center hover:bg-gray-800 w-36 h-12 rounded-2xl mx-auto"
+                    href="{% url 'booking' car.id %}">book car</a>
+                 </div>
+               </div>
+        </div>
+
+{% endblock content %}

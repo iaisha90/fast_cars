@@ -1,0 +1,176 @@
+{% extends 'pages/base.html' %}
+
+{% load static %}
+{% block content %}
+
+<!-- hero section -->
+<div class="h-138 w-screen bg-center bg-cover bg-no-repeat drop-shadow-md"
+style="background-image: url('{% static "pages/images/background_img.jpg" %}');">
+    <div class="h-138 w-screen bg-white/30 backdrop-blur-xs m-0 p-0 relative">
+        <div class="w-6xl">
+            <h1 class="font-inter text-gray-950 font-bold text-5xl p-4 leading-tight tracking-tighter" >
+                Renting a car made easy and quick!
+                <br>
+                Have a car waiting for you when you arrive.
+            </h1>
+        </div>
+        <div class="grid grid-cols-2 gap-4 p-4">
+            <div>
+                <p class="font-montserrat text-lg mt-8 text-gray-800 text-justify p-4">
+                    Discover new horizons with Fast Cars, the car rental service that puts you in control of your journey. 
+                    Whether it’s a weekend getaway, a business trip, or a spontaneous adventure, our premium vehicles 
+                    and seamless booking process let you travel in style and comfort.
+                </p>
+                <!-- navigate to car_list page -->
+                <a 
+                class="bg-gray-900 text-amber-300 flex items-center justify-center hover:bg-gray-800 w-36 h-12 rounded-2xl absolute ml-80 mt-12"
+                href="{% url 'cars' %}">Get started</a>
+            </div>
+            <div class="box-content h-84 w-full mr-8 overflow-hidden rounded-lg">
+                <img src="{% static 'pages/images/hero_img.jpg' %}" alt="" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </div>
+</div>
+<!-- services section -->
+ <div class="w-full absolute">
+    <div class="m-auto">
+        <h2 class="relative text-4xl font-inter py-6 text-center">Our Services</h2>
+    </div>
+    <div class="grid grid-cols-2 gap-4 p-4 mt-12">
+        <div>
+            <div class="inline">
+                <div class="w-2xs h-14 -skew-x-12 bg-amber-400 relative ml-40">
+                    <div class="transform skew-x-12 absolute ml-5 mt-3">
+                        <h3
+                    class="text-2xl flex items-center text-gray-950"
+                    ><img src="{% static 'pages/images/icons8-car-rental-50.png' %}" class="h-6 w-6">Reliable car rentals</h3>
+                    </div>
+                </div>           
+            </div>
+            <p class="text-lg font-montserrat text-justify p-8">
+                Our car rental services provide flexible, reliable, and affordable transportation solutions for every journey. 
+                From compact cars for city travel to premium vehicles for business or leisure, Fast Cars offers a wide range of
+                 well-maintained options to suit your needs. With simple booking, transparent pricing, and 
+                 exceptional customer service, renting a car has never been easier.
+            </p>
+            <button
+                class="bg-gray-900 text-amber-300 hover:bg-gray-800 w-36 h-12 rounded-2xl absolute ml-80 mt-12"
+                >Learn more</button>
+        </div>
+        <div>
+            <img src="{% static 'pages/images/services_carrental.jpg' %}" alt=""
+            class="size-96 rounded-md m-auto"
+            >
+        </div>
+    </div>
+
+    <div class="grid grid-cols-2 gap-4 p-4 mt-12">
+        <div>
+            <img src="{% static 'pages/images/services_airport.jpg' %}" alt=""
+            class="size-96 rounded-md m-auto"
+            >
+        </div>
+        <div>
+            <div class="inline">
+                <div class="w-96 h-14 -skew-x-12 bg-amber-400 relative ml-40">
+                    <div class="transform skew-x-12 absolute ml-5 mt-3">
+                        <h3
+                    class="text-2xl flex items-center text-gray-950"
+                    ><img src="{% static 'pages/images/icons8-airport-50.png' %}" class="h-6 w-6">Airport pickup and drop-off</h3>
+                    </div>
+                </div>           
+            </div>
+            <p class="text-lg font-montserrat text-justify p-8">
+                Fast Cars offers reliable and convenient airport services designed to make your journey smooth from 
+                the moment you land. Skip the long queues and enjoy seamless pick-up and drop-off right at the airport,
+                 with a wide selection of well-maintained vehicles ready when you arrive. Whether you’re traveling for business or 
+                 leisure, our efficient booking process and on-time service ensure you get on the road quickly and comfortably, 
+                 without stress or delays.
+            </p>
+            <button
+                class="bg-gray-900 text-amber-300 hover:bg-gray-800 w-36 h-12 rounded-2xl absolute ml-80 mt-12"
+                >Learn more</button>
+        </div>
+        
+    </div>
+    <div class="grid grid-cols-2 gap-4 p-4 mt-12">
+        <div>
+            <div class="inline">
+                <div class="w-96 h-14 -skew-x-12 bg-amber-400 relative ml-40">
+                    <div class="transform skew-x-12 absolute ml-5 mt-3">
+                        <h3
+                    class="text-2xl flex items-center text-gray-950"
+                    ><img src="{% static 'pages/images/icons8-car-service-50.png' %}" class="h-6 w-6">Road-side car maintenance</h3>
+                    </div>
+                </div>           
+            </div>
+            <p class="text-lg font-montserrat text-justify p-8">
+                Fast Cars’ roadside maintenance service is designed to give you complete peace of mind wherever your 
+                journey takes you. From flat tires and battery jump-starts to minor mechanical issues, 
+                our responsive support team is just a call away, ready to get you back on the road quickly and safely. 
+                Whether you’re driving across the city or exploring new destinations, we ensure help arrives 
+                when you need it most—so your trip stays smooth, stress-free, and uninterrupted.
+            </p>
+            <button
+                class="bg-gray-900 text-amber-300 hover:bg-gray-800 w-36 h-12 rounded-2xl absolute ml-80 mt-12"
+                >Learn more</button>
+        </div>
+        <div>
+            <img src="{% static 'pages/images/services_maintenance.jpg' %}" alt=""
+            class="size-96 rounded-md m-auto"
+            >
+        </div>
+    </div>
+    <!-- footer -->
+    <div class="mt-20 bg-gray-900">
+        <div class="p-20">
+            <div class="grid grid-cols-4 gap-30 p-10 border-t-2 border-b-2 border-gray-600 text-amber-600">
+                <div>
+                    <div>
+                        <p class="font-bold font-inter">Site Map</p>
+                    </div>
+                    <div>
+                        <ul class="font-montserrat font-light">
+                            <li><a href="{% url 'home_page'%}"></a></li>
+                            <li>about us</li>
+                            <li>contact us</li>
+                        </ul>
+                    </div>
+                </div>
+                <div>
+                    <div>
+                        <h4 class="font-bold font-inter">opening hours</h4>
+                    </div>
+                    <div>
+                        <p class="font-montserrat font-light">
+                            Monday - Sunday
+                            <br>
+                            8 AM - 5 PM
+                        </p>
+                    </div>
+                </div>
+                <div>
+                    <div>
+                        <h4 class="font-bold font-inter">Address</h4>
+                    </div>
+                    <div>
+                        <p class="font-montserrat font-light">No.2 Zoo road, Kumbotso, <br> Kano</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="font-bold font-inter"><h4>Follow Us</h4></div>
+                    <div>
+                        <ul class="font-montserrat font-light">
+                        <li>Facebook</li>
+                        <li>Instagram</li>
+                        <li>twitter</li>
+                    </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+ </div>
+{% endblock content %}

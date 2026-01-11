@@ -1,0 +1,44 @@
+{% extends 'pages/base.html' %}
+
+{% load static %}
+{% block content %}
+
+
+  <div class="w-[25%] mx-auto mt-16 p-8 border-2 rounded-xl border-gray-500">
+
+  <h2 class="text-3xl font-semibold text-center mb-8">Login</h2>
+
+  <form method="post" class="space-y-6">
+    {% csrf_token %}
+
+    <div class="ml-14">
+        <div class="field">
+            <label>Username</label>
+            <div class="w-140">
+                {{ form.username }}
+            </div>
+        </div>
+
+        <div class="field">
+            <label>Password</label>
+            <div class="w-140">
+                {{ form.password }}
+            </div>
+        </div>
+    </div>
+
+    <button
+      class="w-40 mx-auto block bg-gray-900 text-amber-300 py-2 rounded-lg hover:bg-gray-800">
+      Login
+    </button>
+    <div class="flex flex-row">
+        <p>dont have an account?</p>
+        <a 
+        class="font-bold text-gray-800 font-inter ml-2"
+        href="{% url 'register' %}">create an account</a>
+    </div>
+  </form>
+
+</div>
+
+{% endblock content %}

@@ -1,0 +1,51 @@
+{% extends 'pages/base.html' %}
+
+{% load static %}
+{% block content %}
+
+<div class="flex flex-row p-4">
+    <h1 class="text-5xl italic text-amber-950">Hello {{user.first_name}} {{user.last_name}}!</h1> 
+    <img src="{% static 'pages/images/wave.png' %}" alt="" width="40px" height="40px">
+    <form method="post" action="{% url 'logout' %}"
+    class="ml-auto"
+    >
+        {% csrf_token %}
+        <button 
+        class= "bg-red-700 text-gray-900 flex items-center justify-center hover:bg-red-500 w-36 h-12 rounded-2xl mx-auto"
+        type="submit">Logout</button>
+    </form>
+</div>
+
+<div>
+    <div class="w-[50%] mx-auto mt-8 p-8 bg-gray-200 text-amber-950 rounded-md drop-shadow-sm" >
+        <div><h2 class="text-3xl font-inter flex justify-center">Account info:</h2></div>
+        <div class="flex flex-row justify-evenly text-2xl font-montserrat">        
+            <h3>Username: {{user.username}}</h3>
+            <h3>email: {{user.email}}</h3>
+        </div>
+    </div>
+    <div class="w-[50%] mx-auto mt-8 p-8 bg-gray-200 text-amber-950 rounded-md drop-shadow-sm">
+       <div><h2 class="text-3xl font-inter flex justify-center">profile info:</h2></div>
+        <div class="grid grid-cols-2 gap-2 text-2xl font-montserrat mt-4">
+            <p>Age: {{client.age}}</p>
+            <p>Address: {{client.address}}</p>
+            <p>phone: {{client.phone}}</p>
+            <p>City: {{client.city}}</p>
+            <p>State: {{client.state}}</p>
+        </div>
+        <div class="flex flex-row justify-around mt-8">
+            <div>
+                <a 
+                class="bg-gray-900 text-amber-300 flex items-center justify-center hover:bg-gray-800 w-36 h-12 rounded-2xl mx-auto"
+                href="{% url 'profile_update' %}">update profile</a>
+            </div>
+            <div>
+                <a 
+                class="bg-gray-900 text-amber-300 flex items-center justify-center hover:bg-gray-800 w-36 h-12 rounded-2xl mx-auto"
+                href="{% url 'cars' %}">rent a car</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock content %}

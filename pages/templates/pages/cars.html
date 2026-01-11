@@ -1,0 +1,29 @@
+{% extends 'pages/base.html' %}
+
+{% load static %}
+{% block content %}
+    <div>
+        <div class="p-6">
+            <h3
+            class="text-center text-4xl text-gray-900 font-inter"
+            >pick from our collection of cars</h3>
+        </div>
+        <div class="grid grid-cols-3 gap-6">
+            {% for car in cars %}
+               <div>
+                 <img src="{% static 'pages/images/' %}{{ car.image }}" alt="" width="400" height="300"
+                 class="drop-shadow-sm shadow-black"
+                 >
+                 <div class="w-75">
+                    <h2 class="font-inter font-bold p-2">{{car.name}}</h2>
+                    <a 
+                    class="bg-gray-900 text-amber-300 flex items-center justify-center hover:bg-gray-800 w-36 h-12 rounded-xl mx-auto"
+                    href="{% url 'car_details' car.id %}">book car</a>
+                 </div>
+               </div>
+             {% endfor%}
+        </div>
+    </div>
+    
+   
+{% endblock content %}
