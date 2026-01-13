@@ -3,18 +3,39 @@
 {% load static %}
 {% block content %}
 
-<div>
-    <div>
-        <div>
-            <div>
-                <img src="{% static 'pages/images/placeholder.png' %}=" alt="">
-                <h3>head office</h3>
-                <p>No 2 Zoo road, Kumbotso Kano</p>
-                <h3>Sabon gari office</h3>
-                <p>No 33, France road, Sabon gari, Kano </p>
-                <h3>Tarauni Office</h3>
-                <p>No 1, Maiduguri road, Tarauni, Kano</p>
-            </div>
+<div class="w-full bg-gray-950">
+    <h1  class="text-5xl font-bold font-inter text-amber-500 flex justify-center">Get in Touch</h1>
+    <div class="text-amber-50 flex justify-center">
+            <div class="grid grid-cols-3 gap-24 p-10">
+                <div class="flex flex-col gap-2">
+                    <img src="{% static 'pages/images/placeholder.png' %}" alt="" width="100px">
+                    <h2 class="text-2xl font-bold font-inter mt-4">Adress</h2>
+                    <h3 class="text-2xl font-lato mt-2">head office</h3>
+                    <p class="font-montserrat">No 2 Zoo road, Kumbotso Kano</p>
+                    <h3 class="text-2xl font-lato mt-2">Sabon gari office</h3>
+                    <p class="font-montserrat">No 33, France road, Sabon gari, Kano </p>
+                    <h3 class="text-2xl font-lato mt-2">Tarauni Office</h3>
+                    <p class="font-montserrat">No 1, Maiduguri road, Tarauni, Kano</p>
+                </div>
+                <div class="flex flex-col gap-2">
+                    <img src="{% static 'pages/images/phone.png' %}" alt="" width="100px">
+                    <h2 class="text-2xl font-bold font-inter mt-4">Phone</h2>
+                    <h3 class="text-2xl font-lato mt-2">Head Office</h3>
+                    <p class="font-montserrat">080123485623</p>
+                    <h3 class="text-2xl font-lato mt-2">Tarauni Office</h3>
+                    <p class="font-montserrat">08165467954</p>
+                    <h3 class="text-2xl font-lato mt-2">Sabon Gari Office</h3>
+                    <p class="font-montserrat">08099999999</p>
+                    <h3 class="text-2xl font-lato mt-2">Book Pick Up</h3>
+                    <p class="font-monteserrat">09176868768</p>
+                    <h3 class="text-2xl font-lato mt-2">Road side Maintenance</h3>
+                    <p class="font-montserrat">070858675634</p>
+                </div>
+                <div class="flex flex-col gap-2">
+                    <img src="{% static 'pages/images/email.png' %}" alt="" width="100px">
+                    <h2 class="text-2xl font-bold font-inter mt-4">Email</h2>
+                    <p class="font-montserrat">fastcars@gmail.com</p>
+                </div>
         </div>
     </div>
 </div>

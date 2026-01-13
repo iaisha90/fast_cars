@@ -54,9 +54,9 @@ style="background-image: url('{% static "pages/images/background_img.jpg" %}');"
                  well-maintained options to suit your needs. With simple booking, transparent pricing, and 
                  exceptional customer service, renting a car has never been easier.
             </p>
-            <button
-                class="bg-gray-900 text-amber-300 hover:bg-gray-800 w-36 h-12 rounded-2xl absolute ml-80 mt-12"
-                >Learn more</button>
+            <a 
+                class="bg-gray-900 text-amber-300 flex items-center justify-center hover:bg-gray-800 w-36 h-12 rounded-2xl absolute ml-80 mt-12"
+                href="{% url 'contact' %}">Learn More</a>
         </div>
         <div>
             <img src="{% static 'pages/images/services_carrental.jpg' %}" alt=""
@@ -88,9 +88,9 @@ style="background-image: url('{% static "pages/images/background_img.jpg" %}');"
                  leisure, our efficient booking process and on-time service ensure you get on the road quickly and comfortably, 
                  without stress or delays.
             </p>
-            <button
-                class="bg-gray-900 text-amber-300 hover:bg-gray-800 w-36 h-12 rounded-2xl absolute ml-80 mt-12"
-                >Learn more</button>
+            <a 
+                class="bg-gray-900 text-amber-300 flex items-center justify-center hover:bg-gray-800 w-36 h-12 rounded-2xl absolute ml-80 mt-12"
+                href="{% url 'contact' %}">Learn More</a>
         </div>
         
     </div>
@@ -112,9 +112,9 @@ style="background-image: url('{% static "pages/images/background_img.jpg" %}');"
                 Whether you’re driving across the city or exploring new destinations, we ensure help arrives 
                 when you need it most—so your trip stays smooth, stress-free, and uninterrupted.
             </p>
-            <button
-                class="bg-gray-900 text-amber-300 hover:bg-gray-800 w-36 h-12 rounded-2xl absolute ml-80 mt-12"
-                >Learn more</button>
+            <a 
+                class="bg-gray-900 text-amber-300 flex items-center justify-center hover:bg-gray-800 w-36 h-12 rounded-2xl absolute ml-80 mt-12"
+                href="{% url 'contact' %}">Learn More</a>
         </div>
         <div>
             <img src="{% static 'pages/images/services_maintenance.jpg' %}" alt=""
@@ -134,7 +134,7 @@ style="background-image: url('{% static "pages/images/background_img.jpg" %}');"
                         <ul class="font-montserrat font-light">
                             <li><a href="{% url 'home_page'%}"></a></li>
                             <li>about us</li>
-                            <li>contact us</li>
+                            <li><a href="{% url 'contact' %}"></a></li>
                         </ul>
                     </div>
                 </div>

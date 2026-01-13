@@ -141,3 +141,9 @@ def car_details(request, car_id):
     car = get_object_or_404(Car, id = car_id)
     return render(request, 'pages/car_details.html', {'car': car})
 
+def contact(request):
+    context = {
+        'title': 'Contact us'
+    }
+    return render(request, 'pages/contact.html', context)
+

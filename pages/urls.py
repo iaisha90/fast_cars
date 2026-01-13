@@ -1,5 +1,5 @@
 from django.urls import path
-from .views import home, cars_list, register, profile, entry, profile_update, booking, car_details
+from .views import home, cars_list, register, profile, entry, profile_update, booking, car_details, contact
 from django.contrib.auth import views as auth_views
 
 urlpatterns = [
@@ -12,5 +12,6 @@ urlpatterns = [
     path('update_profile/', profile_update, name="profile_update"),
     path('booking/<int:car_id>/', booking, name="booking"),
     path('logout/', auth_views.LogoutView.as_view(next_page='home_page'), name='logout'),
-    path('car_details/<int:car_id>/', car_details, name = "car_details")
+    path('car_details/<int:car_id>/', car_details, name = "car_details"),
+    path('contact_us/',contact, name='contact' )
 ]
